@@ -107,12 +107,51 @@
 
 
 # sayt= input("linki daxil et : ")
-# sayt=sayt.replace("https://www", " ")
-# sayt=sayt.replace(".az", " ")
+# sayt=sayt.replace("https://www", "")
+# sayt=sayt.replace(".az", "")
 
 # print(sayt)
 
 
+
+
+
+# 6Verilen şəxsiyyət vəsiqəsinin düzgünlüyünü yoxlayan kod yazın. 
+# Şəxsiyyət vəsiqəsi:
+
+
+# 1. Şəxsiyyət vəsiqəsi 10 characterdən ibarət olmalıdır. 
+
+
+# chrt=input("10 reqemli kodu yaz ")
+# if len(chrt) ==10:
+#     print("Dogrudur")
+# else:
+#     print("10 reqemli olmalidir")
+
+
+
+
+# 2. Bunun ilk 3 hərfi hərhansı bir ölkənin qısaltması olmalıdır
+# . Misal AZE, TUR, USA. Həmin qısaltmalar böyük hərflə yazılan ingilis şriftləridir. 
+
+# qisa= input("Duzgun kodu yaz : ")
+# if qisa[:3] .isupper():
+#     print("dogrudur")
+# else:
+#     print("Yeniden yoxla")
+
+
+
+
+# 3. Daha sonrakı 7 character isə ancaq rəqəmlərdən ibarət olmalıdır
+
+
+# kod=input("kodu yaz :  ")
+# if (kod[3:]) .isdigit :
+#     print("dogrudur")
+# else :
+#     print("yeniden Yoxla")
 
 
 
@@ -136,4 +175,74 @@
 # reqem=reqem%8==0
 
 
-# print(reqem)
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 8. Bank sistemi hazılayrsınız və istifadəçinin aldığı kredit miqdarına görə ödəyəcəyi yekun borcu hesablamalsınız.
+# Faizlər aşağıdakı kimidir:
+  
+ 
+
+# 1. 2000 AZN altına kredit verilmir
+# 2. 2000 - 10000 AZN arası 5 faiz
+# 3. 10000 - 50000 AZN arası 4 faiz
+# 4. 50000 - 200000 AZN arası 3 faiz
+# 5. 200000 - 500000 AZN arası 2 faiz
+# 6. 500000 AZN yuxarısında kredit verilmir
+
+
+# mebleg= int(input(" Ne qeder Pul Goturmek isdeyirsen : "))
+# if mebleg<2000:
+#     print("Sene Pul Dusmur")
+# elif mebleg<10000:
+#     faiz=5
+#     borc= mebleg + mebleg*faiz/100
+#     print(borc)
+# elif mebleg<50000:
+#     faiz=4
+#     borc= mebleg + mebleg*faiz/100
+#     print(borc)
+# elif mebleg<200000:
+#     faiz=3
+#     borc= mebleg + mebleg*faiz/100
+#     print(borc)
+# elif mebleg<500000:
+#     faiz=2
+#     borc= mebleg + mebleg*faiz/100
+#     print(borc)
+# elif mebleg>500000:
+    
+#     print("sene pul dusmur")
+
+
+# # print(reqem)
+
+
+# print(7*8*3)
+
+
+# a = 'geeksforgeeks'
+# i = 0
+# while i < len(a):
+#     i += 1
+#     pass
+  
+# # print('Value of i :', i)
+
+# i = 0
+# while i < 4:
+#     i += 1
+#     print(i)
+#     break
+# else:
+#     print("No Break")
