@@ -29,15 +29,15 @@
 
 
 
-# sentence = input("Yazin: ")
-# saitler = "aeıioöuüə"
+sentence = input("Yazin: ")
+saitler = "aeıioöuüə"
 
-# count = 0
+count = 0
 
-# for i in sentence:
-#     if i in saitler:
-#         count+=1
-# print(count)
+for i in sentence:
+    if i in saitler:
+        count+=1
+print(count)
 
 
 
